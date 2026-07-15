@@ -3,7 +3,7 @@
     {
       "frame_index": 0,
       "time_sec": 0.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0000",
       "repeat_index": 0,
@@ -97,7 +97,7 @@
     {
       "frame_index": 1,
       "time_sec": 0.03333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0001",
       "repeat_index": 0,
@@ -191,7 +191,7 @@
     {
       "frame_index": 2,
       "time_sec": 0.06666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0002",
       "repeat_index": 0,
@@ -285,7 +285,7 @@
     {
       "frame_index": 3,
       "time_sec": 0.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0003",
       "repeat_index": 0,
@@ -379,7 +379,7 @@
     {
       "frame_index": 4,
       "time_sec": 0.13333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0004",
       "repeat_index": 0,
@@ -473,7 +473,7 @@
     {
       "frame_index": 5,
       "time_sec": 0.16666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0005",
       "repeat_index": 0,
@@ -567,7 +567,7 @@
     {
       "frame_index": 6,
       "time_sec": 0.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0006",
       "repeat_index": 0,
@@ -661,7 +661,7 @@
     {
       "frame_index": 7,
       "time_sec": 0.23333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0007",
       "repeat_index": 0,
@@ -755,7 +755,7 @@
     {
       "frame_index": 8,
       "time_sec": 0.26666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0008",
       "repeat_index": 0,
@@ -849,7 +849,7 @@
     {
       "frame_index": 9,
       "time_sec": 0.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0009",
       "repeat_index": 0,
@@ -943,7 +943,7 @@
     {
       "frame_index": 10,
       "time_sec": 0.3333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0010",
       "repeat_index": 0,
@@ -1037,7 +1037,7 @@
     {
       "frame_index": 11,
       "time_sec": 0.36666666666666664,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0011",
       "repeat_index": 0,
@@ -1131,7 +1131,7 @@
     {
       "frame_index": 12,
       "time_sec": 0.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0012",
       "repeat_index": 0,
@@ -1225,7 +1225,7 @@
     {
       "frame_index": 13,
       "time_sec": 0.43333333333333335,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0013",
       "repeat_index": 0,
@@ -1319,7 +1319,7 @@
     {
       "frame_index": 14,
       "time_sec": 0.4666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0014",
       "repeat_index": 0,
@@ -1413,7 +1413,7 @@
     {
       "frame_index": 15,
       "time_sec": 0.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0015",
       "repeat_index": 0,
@@ -1507,7 +1507,7 @@
     {
       "frame_index": 16,
       "time_sec": 0.5333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0016",
       "repeat_index": 0,
@@ -1601,7 +1601,7 @@
     {
       "frame_index": 17,
       "time_sec": 0.5666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0017",
       "repeat_index": 0,
@@ -1695,7 +1695,7 @@
     {
       "frame_index": 18,
       "time_sec": 0.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0018",
       "repeat_index": 0,
@@ -1789,7 +1789,7 @@
     {
       "frame_index": 19,
       "time_sec": 0.6333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0019",
       "repeat_index": 0,
@@ -1883,7 +1883,7 @@
     {
       "frame_index": 20,
       "time_sec": 0.6666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0020",
       "repeat_index": 0,
@@ -1977,7 +1977,7 @@
     {
       "frame_index": 21,
       "time_sec": 0.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0021",
       "repeat_index": 0,
@@ -2071,7 +2071,7 @@
     {
       "frame_index": 22,
       "time_sec": 0.7333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0022",
       "repeat_index": 0,
@@ -2165,7 +2165,7 @@
     {
       "frame_index": 23,
       "time_sec": 0.7666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0023",
       "repeat_index": 0,
@@ -2259,7 +2259,7 @@
     {
       "frame_index": 24,
       "time_sec": 0.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0024",
       "repeat_index": 0,
@@ -2353,7 +2353,7 @@
     {
       "frame_index": 25,
       "time_sec": 0.8333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0025",
       "repeat_index": 0,
@@ -2447,7 +2447,7 @@
     {
       "frame_index": 26,
       "time_sec": 0.8666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0026",
       "repeat_index": 0,
@@ -2541,7 +2541,7 @@
     {
       "frame_index": 27,
       "time_sec": 0.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0027",
       "repeat_index": 0,
@@ -2635,7 +2635,7 @@
     {
       "frame_index": 28,
       "time_sec": 0.9333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0028",
       "repeat_index": 0,
@@ -2729,7 +2729,7 @@
     {
       "frame_index": 29,
       "time_sec": 0.9666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0029",
       "repeat_index": 0,
@@ -2823,7 +2823,7 @@
     {
       "frame_index": 30,
       "time_sec": 1.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0030",
       "repeat_index": 0,
@@ -2917,7 +2917,7 @@
     {
       "frame_index": 31,
       "time_sec": 1.0333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0031",
       "repeat_index": 0,
@@ -3011,7 +3011,7 @@
     {
       "frame_index": 32,
       "time_sec": 1.0666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0032",
       "repeat_index": 0,
@@ -3105,7 +3105,7 @@
     {
       "frame_index": 33,
       "time_sec": 1.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0033",
       "repeat_index": 0,
@@ -3199,7 +3199,7 @@
     {
       "frame_index": 34,
       "time_sec": 1.1333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0034",
       "repeat_index": 0,
@@ -3293,7 +3293,7 @@
     {
       "frame_index": 35,
       "time_sec": 1.1666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0035",
       "repeat_index": 0,
@@ -3387,7 +3387,7 @@
     {
       "frame_index": 36,
       "time_sec": 1.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0036",
       "repeat_index": 0,
@@ -3481,7 +3481,7 @@
     {
       "frame_index": 37,
       "time_sec": 1.2333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0037",
       "repeat_index": 0,
@@ -3575,7 +3575,7 @@
     {
       "frame_index": 38,
       "time_sec": 1.2666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0038",
       "repeat_index": 0,
@@ -3669,7 +3669,7 @@
     {
       "frame_index": 39,
       "time_sec": 1.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0039",
       "repeat_index": 0,
@@ -3763,7 +3763,7 @@
     {
       "frame_index": 40,
       "time_sec": 1.3333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0040",
       "repeat_index": 0,
@@ -3857,7 +3857,7 @@
     {
       "frame_index": 41,
       "time_sec": 1.3666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0041",
       "repeat_index": 0,
@@ -3951,7 +3951,7 @@
     {
       "frame_index": 42,
       "time_sec": 1.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0042",
       "repeat_index": 0,
@@ -4045,7 +4045,7 @@
     {
       "frame_index": 43,
       "time_sec": 1.4333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0043",
       "repeat_index": 0,
@@ -4139,7 +4139,7 @@
     {
       "frame_index": 44,
       "time_sec": 1.4666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0044",
       "repeat_index": 0,
@@ -4233,7 +4233,7 @@
     {
       "frame_index": 45,
       "time_sec": 1.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0045",
       "repeat_index": 0,
@@ -4327,7 +4327,7 @@
     {
       "frame_index": 46,
       "time_sec": 1.5333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0046",
       "repeat_index": 0,
@@ -4421,7 +4421,7 @@
     {
       "frame_index": 47,
       "time_sec": 1.5666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0047",
       "repeat_index": 0,
@@ -4515,7 +4515,7 @@
     {
       "frame_index": 48,
       "time_sec": 1.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0048",
       "repeat_index": 0,
@@ -4609,7 +4609,7 @@
     {
       "frame_index": 49,
       "time_sec": 1.6333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0049",
       "repeat_index": 0,
@@ -4703,7 +4703,7 @@
     {
       "frame_index": 50,
       "time_sec": 1.6666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0050",
       "repeat_index": 0,
@@ -4797,7 +4797,7 @@
     {
       "frame_index": 51,
       "time_sec": 1.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0051",
       "repeat_index": 0,
@@ -4891,7 +4891,7 @@
     {
       "frame_index": 52,
       "time_sec": 1.7333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0052",
       "repeat_index": 0,
@@ -4985,7 +4985,7 @@
     {
       "frame_index": 53,
       "time_sec": 1.7666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0053",
       "repeat_index": 0,
@@ -5079,7 +5079,7 @@
     {
       "frame_index": 54,
       "time_sec": 1.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0054",
       "repeat_index": 0,
@@ -5173,7 +5173,7 @@
     {
       "frame_index": 55,
       "time_sec": 1.8333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0055",
       "repeat_index": 0,
@@ -5267,7 +5267,7 @@
     {
       "frame_index": 56,
       "time_sec": 1.8666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0056",
       "repeat_index": 0,
@@ -5361,7 +5361,7 @@
     {
       "frame_index": 57,
       "time_sec": 1.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0057",
       "repeat_index": 0,
@@ -5455,7 +5455,7 @@
     {
       "frame_index": 58,
       "time_sec": 1.9333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0058",
       "repeat_index": 0,
@@ -5549,7 +5549,7 @@
     {
       "frame_index": 59,
       "time_sec": 1.9666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0059",
       "repeat_index": 0,
@@ -5643,7 +5643,7 @@
     {
       "frame_index": 60,
       "time_sec": 2.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0060",
       "repeat_index": 0,
@@ -5737,7 +5737,7 @@
     {
       "frame_index": 61,
       "time_sec": 2.033333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0061",
       "repeat_index": 0,
@@ -5831,7 +5831,7 @@
     {
       "frame_index": 62,
       "time_sec": 2.066666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0062",
       "repeat_index": 0,
@@ -5925,7 +5925,7 @@
     {
       "frame_index": 63,
       "time_sec": 2.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0063",
       "repeat_index": 0,
@@ -6019,7 +6019,7 @@
     {
       "frame_index": 64,
       "time_sec": 2.1333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0064",
       "repeat_index": 0,
@@ -6113,7 +6113,7 @@
     {
       "frame_index": 65,
       "time_sec": 2.1666666666666665,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0065",
       "repeat_index": 0,
@@ -6207,7 +6207,7 @@
     {
       "frame_index": 66,
       "time_sec": 2.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0066",
       "repeat_index": 0,
@@ -6301,7 +6301,7 @@
     {
       "frame_index": 67,
       "time_sec": 2.2333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0067",
       "repeat_index": 0,
@@ -6395,7 +6395,7 @@
     {
       "frame_index": 68,
       "time_sec": 2.2666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0068",
       "repeat_index": 0,
@@ -6489,7 +6489,7 @@
     {
       "frame_index": 69,
       "time_sec": 2.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0069",
       "repeat_index": 0,
@@ -6583,7 +6583,7 @@
     {
       "frame_index": 70,
       "time_sec": 2.3333333333333335,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0070",
       "repeat_index": 0,
@@ -6677,7 +6677,7 @@
     {
       "frame_index": 71,
       "time_sec": 2.3666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0071",
       "repeat_index": 0,
@@ -6771,7 +6771,7 @@
     {
       "frame_index": 72,
       "time_sec": 2.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0072",
       "repeat_index": 0,
@@ -6865,7 +6865,7 @@
     {
       "frame_index": 73,
       "time_sec": 2.433333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0073",
       "repeat_index": 0,
@@ -6959,7 +6959,7 @@
     {
       "frame_index": 74,
       "time_sec": 2.466666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0074",
       "repeat_index": 0,
@@ -7053,7 +7053,7 @@
     {
       "frame_index": 75,
       "time_sec": 2.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0075",
       "repeat_index": 0,
@@ -7147,7 +7147,7 @@
     {
       "frame_index": 76,
       "time_sec": 2.533333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0076",
       "repeat_index": 0,
@@ -7241,7 +7241,7 @@
     {
       "frame_index": 77,
       "time_sec": 2.566666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0077",
       "repeat_index": 0,
@@ -7335,7 +7335,7 @@
     {
       "frame_index": 78,
       "time_sec": 2.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0078",
       "repeat_index": 0,
@@ -7429,7 +7429,7 @@
     {
       "frame_index": 79,
       "time_sec": 2.6333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0079",
       "repeat_index": 0,
@@ -7523,7 +7523,7 @@
     {
       "frame_index": 80,
       "time_sec": 2.6666666666666665,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0080",
       "repeat_index": 0,
@@ -7617,7 +7617,7 @@
     {
       "frame_index": 81,
       "time_sec": 2.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0081",
       "repeat_index": 0,
@@ -7711,7 +7711,7 @@
     {
       "frame_index": 82,
       "time_sec": 2.7333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0082",
       "repeat_index": 0,
@@ -7805,7 +7805,7 @@
     {
       "frame_index": 83,
       "time_sec": 2.7666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0083",
       "repeat_index": 0,
@@ -7899,7 +7899,7 @@
     {
       "frame_index": 84,
       "time_sec": 2.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0084",
       "repeat_index": 0,
@@ -7993,7 +7993,7 @@
     {
       "frame_index": 85,
       "time_sec": 2.8333333333333335,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0085",
       "repeat_index": 0,
@@ -8087,7 +8087,7 @@
     {
       "frame_index": 86,
       "time_sec": 2.8666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0086",
       "repeat_index": 0,
@@ -8181,7 +8181,7 @@
     {
       "frame_index": 87,
       "time_sec": 2.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0087",
       "repeat_index": 0,
@@ -8275,7 +8275,7 @@
     {
       "frame_index": 88,
       "time_sec": 2.933333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0088",
       "repeat_index": 0,
@@ -8369,7 +8369,7 @@
     {
       "frame_index": 89,
       "time_sec": 2.966666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0089",
       "repeat_index": 0,
@@ -8463,7 +8463,7 @@
     {
       "frame_index": 90,
       "time_sec": 3.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0090",
       "repeat_index": 0,
@@ -8557,7 +8557,7 @@
     {
       "frame_index": 91,
       "time_sec": 3.033333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0091",
       "repeat_index": 0,
@@ -8651,7 +8651,7 @@
     {
       "frame_index": 92,
       "time_sec": 3.066666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0092",
       "repeat_index": 0,
@@ -8745,7 +8745,7 @@
     {
       "frame_index": 93,
       "time_sec": 3.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0093",
       "repeat_index": 0,
@@ -8839,7 +8839,7 @@
     {
       "frame_index": 94,
       "time_sec": 3.1333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0094",
       "repeat_index": 0,
@@ -8933,7 +8933,7 @@
     {
       "frame_index": 95,
       "time_sec": 3.1666666666666665,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0095",
       "repeat_index": 0,
@@ -9027,7 +9027,7 @@
     {
       "frame_index": 96,
       "time_sec": 3.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0096",
       "repeat_index": 0,
@@ -9121,7 +9121,7 @@
     {
       "frame_index": 97,
       "time_sec": 3.2333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0097",
       "repeat_index": 0,
@@ -9215,7 +9215,7 @@
     {
       "frame_index": 98,
       "time_sec": 3.2666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0098",
       "repeat_index": 0,
@@ -9309,7 +9309,7 @@
     {
       "frame_index": 99,
       "time_sec": 3.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0099",
       "repeat_index": 0,
@@ -9403,7 +9403,7 @@
     {
       "frame_index": 100,
       "time_sec": 3.3333333333333335,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0100",
       "repeat_index": 0,
@@ -9497,7 +9497,7 @@
     {
       "frame_index": 101,
       "time_sec": 3.3666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0101",
       "repeat_index": 0,
@@ -9591,7 +9591,7 @@
     {
       "frame_index": 102,
       "time_sec": 3.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0102",
       "repeat_index": 0,
@@ -9685,7 +9685,7 @@
     {
       "frame_index": 103,
       "time_sec": 3.433333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0103",
       "repeat_index": 0,
@@ -9779,7 +9779,7 @@
     {
       "frame_index": 104,
       "time_sec": 3.466666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0104",
       "repeat_index": 0,
@@ -9873,7 +9873,7 @@
     {
       "frame_index": 105,
       "time_sec": 3.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0105",
       "repeat_index": 0,
@@ -9967,7 +9967,7 @@
     {
       "frame_index": 106,
       "time_sec": 3.533333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0106",
       "repeat_index": 0,
@@ -10061,7 +10061,7 @@
     {
       "frame_index": 107,
       "time_sec": 3.566666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0107",
       "repeat_index": 0,
@@ -10155,7 +10155,7 @@
     {
       "frame_index": 108,
       "time_sec": 3.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0108",
       "repeat_index": 0,
@@ -10249,7 +10249,7 @@
     {
       "frame_index": 109,
       "time_sec": 3.6333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0109",
       "repeat_index": 0,
@@ -10343,7 +10343,7 @@
     {
       "frame_index": 110,
       "time_sec": 3.6666666666666665,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0110",
       "repeat_index": 0,
@@ -10437,7 +10437,7 @@
     {
       "frame_index": 111,
       "time_sec": 3.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0111",
       "repeat_index": 0,
@@ -10531,7 +10531,7 @@
     {
       "frame_index": 112,
       "time_sec": 3.7333333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0112",
       "repeat_index": 0,
@@ -10625,7 +10625,7 @@
     {
       "frame_index": 113,
       "time_sec": 3.7666666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0113",
       "repeat_index": 0,
@@ -10719,7 +10719,7 @@
     {
       "frame_index": 114,
       "time_sec": 3.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0114",
       "repeat_index": 0,
@@ -10813,7 +10813,7 @@
     {
       "frame_index": 115,
       "time_sec": 3.8333333333333335,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0115",
       "repeat_index": 0,
@@ -10907,7 +10907,7 @@
     {
       "frame_index": 116,
       "time_sec": 3.8666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0116",
       "repeat_index": 0,
@@ -11001,7 +11001,7 @@
     {
       "frame_index": 117,
       "time_sec": 3.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0117",
       "repeat_index": 0,
@@ -11095,7 +11095,7 @@
     {
       "frame_index": 118,
       "time_sec": 3.933333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0118",
       "repeat_index": 0,
@@ -11189,7 +11189,7 @@
     {
       "frame_index": 119,
       "time_sec": 3.966666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0119",
       "repeat_index": 0,
@@ -11283,7 +11283,7 @@
     {
       "frame_index": 120,
       "time_sec": 4.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0120",
       "repeat_index": 0,
@@ -11377,7 +11377,7 @@
     {
       "frame_index": 121,
       "time_sec": 4.033333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0121",
       "repeat_index": 0,
@@ -11471,7 +11471,7 @@
     {
       "frame_index": 122,
       "time_sec": 4.066666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0122",
       "repeat_index": 0,
@@ -11565,7 +11565,7 @@
     {
       "frame_index": 123,
       "time_sec": 4.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0123",
       "repeat_index": 0,
@@ -11659,7 +11659,7 @@
     {
       "frame_index": 124,
       "time_sec": 4.133333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0124",
       "repeat_index": 0,
@@ -11753,7 +11753,7 @@
     {
       "frame_index": 125,
       "time_sec": 4.166666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0125",
       "repeat_index": 0,
@@ -11847,7 +11847,7 @@
     {
       "frame_index": 126,
       "time_sec": 4.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0126",
       "repeat_index": 0,
@@ -11941,7 +11941,7 @@
     {
       "frame_index": 127,
       "time_sec": 4.233333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0127",
       "repeat_index": 0,
@@ -12035,7 +12035,7 @@
     {
       "frame_index": 128,
       "time_sec": 4.266666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0128",
       "repeat_index": 0,
@@ -12129,7 +12129,7 @@
     {
       "frame_index": 129,
       "time_sec": 4.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0129",
       "repeat_index": 0,
@@ -12223,7 +12223,7 @@
     {
       "frame_index": 130,
       "time_sec": 4.333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0130",
       "repeat_index": 0,
@@ -12317,7 +12317,7 @@
     {
       "frame_index": 131,
       "time_sec": 4.366666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0131",
       "repeat_index": 0,
@@ -12411,7 +12411,7 @@
     {
       "frame_index": 132,
       "time_sec": 4.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0132",
       "repeat_index": 0,
@@ -12505,7 +12505,7 @@
     {
       "frame_index": 133,
       "time_sec": 4.433333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0133",
       "repeat_index": 0,
@@ -12599,7 +12599,7 @@
     {
       "frame_index": 134,
       "time_sec": 4.466666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0134",
       "repeat_index": 0,
@@ -12693,7 +12693,7 @@
     {
       "frame_index": 135,
       "time_sec": 4.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0135",
       "repeat_index": 0,
@@ -12787,7 +12787,7 @@
     {
       "frame_index": 136,
       "time_sec": 4.533333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0136",
       "repeat_index": 0,
@@ -12881,7 +12881,7 @@
     {
       "frame_index": 137,
       "time_sec": 4.566666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0137",
       "repeat_index": 0,
@@ -12975,7 +12975,7 @@
     {
       "frame_index": 138,
       "time_sec": 4.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0138",
       "repeat_index": 0,
@@ -13069,7 +13069,7 @@
     {
       "frame_index": 139,
       "time_sec": 4.633333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0139",
       "repeat_index": 0,
@@ -13163,7 +13163,7 @@
     {
       "frame_index": 140,
       "time_sec": 4.666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0140",
       "repeat_index": 0,
@@ -13257,7 +13257,7 @@
     {
       "frame_index": 141,
       "time_sec": 4.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0141",
       "repeat_index": 0,
@@ -13351,7 +13351,7 @@
     {
       "frame_index": 142,
       "time_sec": 4.733333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0142",
       "repeat_index": 0,
@@ -13445,7 +13445,7 @@
     {
       "frame_index": 143,
       "time_sec": 4.766666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0143",
       "repeat_index": 0,
@@ -13539,7 +13539,7 @@
     {
       "frame_index": 144,
       "time_sec": 4.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0144",
       "repeat_index": 0,
@@ -13633,7 +13633,7 @@
     {
       "frame_index": 145,
       "time_sec": 4.833333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0145",
       "repeat_index": 0,
@@ -13727,7 +13727,7 @@
     {
       "frame_index": 146,
       "time_sec": 4.866666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0146",
       "repeat_index": 0,
@@ -13821,7 +13821,7 @@
     {
       "frame_index": 147,
       "time_sec": 4.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0147",
       "repeat_index": 0,
@@ -13915,7 +13915,7 @@
     {
       "frame_index": 148,
       "time_sec": 4.933333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0148",
       "repeat_index": 0,
@@ -14009,7 +14009,7 @@
     {
       "frame_index": 149,
       "time_sec": 4.966666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0149",
       "repeat_index": 0,
@@ -14103,7 +14103,7 @@
     {
       "frame_index": 150,
       "time_sec": 5.0,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0150",
       "repeat_index": 0,
@@ -14197,7 +14197,7 @@
     {
       "frame_index": 151,
       "time_sec": 5.033333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0151",
       "repeat_index": 0,
@@ -14291,7 +14291,7 @@
     {
       "frame_index": 152,
       "time_sec": 5.066666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0152",
       "repeat_index": 0,
@@ -14385,7 +14385,7 @@
     {
       "frame_index": 153,
       "time_sec": 5.1,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0153",
       "repeat_index": 0,
@@ -14479,7 +14479,7 @@
     {
       "frame_index": 154,
       "time_sec": 5.133333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0154",
       "repeat_index": 0,
@@ -14573,7 +14573,7 @@
     {
       "frame_index": 155,
       "time_sec": 5.166666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0155",
       "repeat_index": 0,
@@ -14667,7 +14667,7 @@
     {
       "frame_index": 156,
       "time_sec": 5.2,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0156",
       "repeat_index": 0,
@@ -14761,7 +14761,7 @@
     {
       "frame_index": 157,
       "time_sec": 5.233333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0157",
       "repeat_index": 0,
@@ -14855,7 +14855,7 @@
     {
       "frame_index": 158,
       "time_sec": 5.266666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0158",
       "repeat_index": 0,
@@ -14949,7 +14949,7 @@
     {
       "frame_index": 159,
       "time_sec": 5.3,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0159",
       "repeat_index": 0,
@@ -15043,7 +15043,7 @@
     {
       "frame_index": 160,
       "time_sec": 5.333333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0160",
       "repeat_index": 0,
@@ -15137,7 +15137,7 @@
     {
       "frame_index": 161,
       "time_sec": 5.366666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0161",
       "repeat_index": 0,
@@ -15231,7 +15231,7 @@
     {
       "frame_index": 162,
       "time_sec": 5.4,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0162",
       "repeat_index": 0,
@@ -15325,7 +15325,7 @@
     {
       "frame_index": 163,
       "time_sec": 5.433333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0163",
       "repeat_index": 0,
@@ -15419,7 +15419,7 @@
     {
       "frame_index": 164,
       "time_sec": 5.466666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0164",
       "repeat_index": 0,
@@ -15513,7 +15513,7 @@
     {
       "frame_index": 165,
       "time_sec": 5.5,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0165",
       "repeat_index": 0,
@@ -15607,7 +15607,7 @@
     {
       "frame_index": 166,
       "time_sec": 5.533333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0166",
       "repeat_index": 0,
@@ -15701,7 +15701,7 @@
     {
       "frame_index": 167,
       "time_sec": 5.566666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0167",
       "repeat_index": 0,
@@ -15795,7 +15795,7 @@
     {
       "frame_index": 168,
       "time_sec": 5.6,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0168",
       "repeat_index": 0,
@@ -15889,7 +15889,7 @@
     {
       "frame_index": 169,
       "time_sec": 5.633333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0169",
       "repeat_index": 0,
@@ -15983,7 +15983,7 @@
     {
       "frame_index": 170,
       "time_sec": 5.666666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0170",
       "repeat_index": 0,
@@ -16077,7 +16077,7 @@
     {
       "frame_index": 171,
       "time_sec": 5.7,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0171",
       "repeat_index": 0,
@@ -16171,7 +16171,7 @@
     {
       "frame_index": 172,
       "time_sec": 5.733333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0172",
       "repeat_index": 0,
@@ -16265,7 +16265,7 @@
     {
       "frame_index": 173,
       "time_sec": 5.766666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0173",
       "repeat_index": 0,
@@ -16359,7 +16359,7 @@
     {
       "frame_index": 174,
       "time_sec": 5.8,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0174",
       "repeat_index": 0,
@@ -16453,7 +16453,7 @@
     {
       "frame_index": 175,
       "time_sec": 5.833333333333333,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0175",
       "repeat_index": 0,
@@ -16547,7 +16547,7 @@
     {
       "frame_index": 176,
       "time_sec": 5.866666666666666,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0176",
       "repeat_index": 0,
@@ -16641,7 +16641,7 @@
     {
       "frame_index": 177,
       "time_sec": 5.9,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0177",
       "repeat_index": 0,
@@ -16735,7 +16735,7 @@
     {
       "frame_index": 178,
       "time_sec": 5.933333333333334,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0178",
       "repeat_index": 0,
@@ -16829,7 +16829,7 @@
     {
       "frame_index": 179,
       "time_sec": 5.966666666666667,
-      "test_case_id": "nearfield_dynamic",
+      "test_case_id": "nearfield_dynamic_elevated",
       "test_type": "dynamic",
       "pose_id": "dynamic_0179",
       "repeat_index": 0,

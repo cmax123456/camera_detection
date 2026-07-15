@@ -1,9 +1,10 @@
 {
-  "version": "0.7.0-nearfield-accuracy-capture",
-  "active_profile": "nearfield_dynamic",
+  "version": "0.7.1-nearfield-elevated-outer-camera-capture",
+  "active_profile": "nearfield_dynamic_elevated",
+  "camera_layout_profile": "elevated_outer_overhead",
   "test_type": "dynamic",
   "capture_mode": "dynamic",
-  "dataset_name": "dataset_helmet_1m_dynamic_0001",
+  "dataset_name": "dataset_helmet_1m_dynamic_elevated_0001",
   "units": "cm",
   "fps": 30,
   "frame_count": 180,
@@ -41,7 +42,7 @@
     ],
     "measured_range_m": [
       0.693105341741992,
-      0.8357032966310471
+      0.836301381082203
     ],
     "per_camera": {
       "Camera_01": {
@@ -61,20 +62,20 @@
         "max_m": 0.748731250055609
       },
       "Camera_05": {
-        "min_m": 0.7746868636647072,
-        "max_m": 0.8309935963433993
+        "min_m": 0.7819619292448391,
+        "max_m": 0.8277602288703434
       },
       "Camera_06": {
-        "min_m": 0.78,
-        "max_m": 0.8357032966310471
+        "min_m": 0.7920841932550258,
+        "max_m": 0.836301381082203
       },
       "Camera_07": {
-        "min_m": 0.7746868636647072,
-        "max_m": 0.8309935963433993
+        "min_m": 0.7819619292448391,
+        "max_m": 0.8277602288703434
       },
       "Camera_08": {
-        "min_m": 0.78,
-        "max_m": 0.8357032966310471
+        "min_m": 0.7920841932550258,
+        "max_m": 0.836301381082203
       }
     }
   },
@@ -82,7 +83,7 @@
     "target_max_m": 1.0,
     "measured_range_m": [
       0.5136525584060635,
-      0.9849111722908991
+      0.9561844311667167
     ],
     "per_camera": {
       "Camera_01": {
@@ -102,20 +103,20 @@
         "max_m": 0.9018559200655544
       },
       "Camera_05": {
-        "min_m": 0.6133367493270686,
-        "max_m": 0.9187812797600009
+        "min_m": 0.6371743909604936,
+        "max_m": 0.8811031568199319
       },
       "Camera_06": {
-        "min_m": 0.6588453016251437,
-        "max_m": 0.932803492496276
+        "min_m": 0.6857048780082247,
+        "max_m": 0.9087811688099514
       },
       "Camera_07": {
-        "min_m": 0.6521666880348869,
-        "max_m": 0.9849111722908991
+        "min_m": 0.6599500062027351,
+        "max_m": 0.9561844311667167
       },
       "Camera_08": {
-        "min_m": 0.6686396001484219,
-        "max_m": 0.9589676684523404
+        "min_m": 0.6724996760643686,
+        "max_m": 0.9338280553938821
       }
     }
   },

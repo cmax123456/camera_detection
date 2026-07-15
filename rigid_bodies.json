@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0-nearfield-accuracy-capture",
+  "version": "0.7.1-nearfield-elevated-outer-camera-capture",
   "generated_from_spawned_blueprint_instance": true,
   "units": "cm",
   "marker_visual": {
